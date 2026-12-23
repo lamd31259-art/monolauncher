@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mono Launcher</string>
+    <string name="settings_title">settings</string>
+    <string name="all_apps_title">all apps</string>
+    <string name="pick_app_title">choose app</string>
+
+    <string name="action_edit">edit</string>
+    <string name="action_apps">apps</string>
+    <string name="action_add_shortcut">+ add shortcut</string>
+    <string name="action_add_to_home">add to home</string>
+    <string name="action_edit_name_app">edit name &amp; app</string>
+    <string name="action_change_app">change app</string>
+    <string name="action_change_short">change ›</string>
+    <string name="action_clear_link">unlink app</string>
+    <string name="action_choose_app">choose app</string>
+    <string name="label_current_app">current</string>
+    <string name="action_move_up">move up</string>
+    <string name="action_move_down">move down</string>
+    <string name="action_delete">delete</string>
+    <string name="action_save">save</string>
+    <string name="action_cancel">cancel</string>
+    <string name="action_reset_defaults">reset default list</string>
+    <string name="action_set_default_home">set as default launcher</string>
+    <string name="action_back">back</string>
+    <string name="action_done">done</string>
+    <string name="action_settings">settings</string>
+
+    <string name="label_display_name">display name</string>
+    <string name="label_linked_app">linked app</string>
+    <string name="label_not_linked">not linked — tap to choose</string>
+    <string name="label_app_missing">app unavailable — tap to re-link</string>
+    <string name="label_shortcuts_section">home shortcuts</string>
+    <string name="label_appearance_section">appearance</string>
+    <string name="label_system_section">launcher</string>
+
+    <string name="pref_lowercase">lowercase names</string>
+    <string name="pref_status_header">show clock &amp; battery</string>
+    <string name="pref_fullscreen">fullscreen (hide system bars)</string>
+    <string name="pref_text_size">text size</string>
+    <string name="pref_item_spacing">item spacing</string>
+
+    <string name="size_small">small</string>
+    <string name="size_medium">medium</string>
+    <string name="size_large">large</string>
+
+    <string name="spacing_compact">compact</string>
+    <string name="spacing_normal">normal</string>
+    <string name="spacing_spacious">spacious</string>
+
+    <string name="hint_search_apps">search apps…</string>
+    <string name="hint_shortcut_name">e.g. music, photos, radio</string>
+
+    <string name="empty_shortcuts">no shortcuts yet — tap + add shortcut</string>
+    <string name="empty_apps_search">no matching apps found</string>
+    <string name="dialog_new_shortcut">new shortcut</string>
+    <string name="dialog_edit_shortcut">edit shortcut</string>
+    <string name="dialog_reset_confirm">restore the 8 default items?</string>
+    <string name="dialog_delete_confirm">remove \"%1$s\" from home?</string>
+
+    <string name="toast_linked">linked \"%1$s\" to %2$s</string>
+    <string name="toast_added">added \"%1$s\"</string>
+    <string name="toast_deleted">removed \"%1$s\"</string>
+    <string name="toast_reset">default list restored</string>
+    <string name="toast_launch_failed">cannot open %1$s</string>
+    <string name="toast_enter_name">please enter a display name</string>
+    <string name="toast_home_hint">choose Mono Launcher as your home app</string>
+
+    <string name="cd_battery">Battery %1$d percent</string>
+    <string name="cd_battery_charging">Battery %1$d percent, charging</string>
+    <string name="cd_move_up">Move %1$s up</string>
+    <string name="cd_move_down">Move %1$s down</string>
+    <string name="cd_delete_item">Delete %1$s</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>

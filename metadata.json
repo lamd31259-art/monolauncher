@@ -1,0 +1,6 @@
+{
+  "name": "Mono Launcher",
+  "description": "Minimalist dark text launcher for Android 4.4.2 (API 19) and newer. Customize lowercase names and link them to any installed app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

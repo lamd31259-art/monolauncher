@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mono Launcher</string>
+    <string name="settings_title">cài đặt</string>
+    <string name="all_apps_title">tất cả ứng dụng</string>
+    <string name="pick_app_title">chọn ứng dụng</string>
+
+    <string name="action_edit">chỉnh sửa</string>
+    <string name="action_apps">ứng dụng</string>
+    <string name="action_add_shortcut">+ thêm mục</string>
+    <string name="action_add_to_home">thêm ra màn hình chính</string>
+    <string name="action_edit_name_app">đổi tên &amp; app</string>
+    <string name="action_change_app">đổi ứng dụng</string>
+    <string name="action_change_short">đổi ›</string>
+    <string name="action_clear_link">bỏ liên kết</string>
+    <string name="action_choose_app">chọn ứng dụng</string>
+    <string name="label_current_app">đang dùng</string>
+    <string name="action_move_up">chuyển lên</string>
+    <string name="action_move_down">chuyển xuống</string>
+    <string name="action_delete">xóa</string>
+    <string name="action_save">lưu</string>
+    <string name="action_cancel">hủy</string>
+    <string name="action_reset_defaults">khôi phục mặc định</string>
+    <string name="action_set_default_home">đặt làm launcher mặc định</string>
+    <string name="action_back">quay lại</string>
+    <string name="action_done">xong</string>
+    <string name="action_settings">cài đặt</string>
+
+    <string name="label_display_name">tên hiển thị</string>
+    <string name="label_linked_app">ứng dụng liên kết</string>
+    <string name="label_not_linked">chưa chọn app — bấm để gán</string>
+    <string name="label_app_missing">app đã gỡ — bấm để chọn lại</string>
+    <string name="label_shortcuts_section">danh sách trang chủ</string>
+    <string name="label_appearance_section">giao diện</string>
+    <string name="label_system_section">launcher</string>
+
+    <string name="pref_lowercase">viết thường toàn bộ</string>
+    <string name="pref_status_header">hiện đồng hồ &amp; pin</string>
+    <string name="pref_fullscreen">toàn màn hình (ẩn thanh hệ thống)</string>
+    <string name="pref_text_size">cỡ chữ</string>
+    <string name="pref_item_spacing">khoảng cách dòng</string>
+
+    <string name="size_small">nhỏ</string>
+    <string name="size_medium">vừa</string>
+    <string name="size_large">lớn</string>
+
+    <string name="spacing_compact">gọn</string>
+    <string name="spacing_normal">vừa</string>
+    <string name="spacing_spacious">thoáng</string>
+
+    <string name="hint_search_apps">tìm ứng dụng…</string>
+    <string name="hint_shortcut_name">vd: nhạc, ảnh, radio</string>
+
+    <string name="empty_shortcuts">chưa có mục nào — bấm + thêm mục</string>
+    <string name="empty_apps_search">không tìm thấy ứng dụng</string>
+    <string name="dialog_new_shortcut">thêm mục mới</string>
+    <string name="dialog_edit_shortcut">chỉnh sửa mục</string>
+    <string name="dialog_reset_confirm">khôi phục lại 8 mục mặc định?</string>
+    <string name="dialog_delete_confirm">xóa \"%1$s\" khỏi màn hình chính?</string>
+
+    <string name="toast_linked">đã gán \"%1$s\" → %2$s</string>
+    <string name="toast_added">đã thêm \"%1$s\"</string>
+    <string name="toast_deleted">đã xóa \"%1$s\"</string>
+    <string name="toast_reset">đã khôi phục danh sách mặc định</string>
+    <string name="toast_launch_failed">không mở được %1$s</string>
+    <string name="toast_enter_name">vui lòng nhập tên hiển thị</string>
+    <string name="toast_home_hint">chọn Mono Launcher làm màn hình chính</string>
+
+    <string name="cd_battery">Pin %1$d phần trăm</string>
+    <string name="cd_battery_charging">Pin %1$d phần trăm, đang sạc</string>
+    <string name="cd_move_up">Đưa %1$s lên</string>
+    <string name="cd_move_down">Đưa %1$s xuống</string>
+    <string name="cd_delete_item">Xóa %1$s</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_clear_search">Xóa tìm kiếm</string>
+</resources>
